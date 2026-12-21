@@ -1,0 +1,48 @@
+{
+ "face_detection_yunet_2023mar.onnx": {
+  "bytes": 232589,
+  "licence": "MIT",
+  "parts": [
+   "face_detection_yunet_2023mar.onnx"
+  ]
+ },
+ "migan_pipeline_v2.onnx": {
+  "bytes": 28079181,
+  "licence": "MIT",
+  "parts": [
+   "migan_pipeline_v2.onnx"
+  ]
+ },
+ "lama_fp32.onnx": {
+  "bytes": 208044816,
+  "licence": "Apache-2.0",
+  "parts": [
+   "lama_fp32.onnx.part0",
+   "lama_fp32.onnx.part1",
+   "lama_fp32.onnx.part2",
+   "lama_fp32.onnx.part3",
+   "lama_fp32.onnx.part4"
+  ]
+ },
+ "face_landmarker.task": {
+  "bytes": 3758596,
+  "licence": "Apache-2.0",
+  "parts": [
+   "face_landmarker.task"
+  ]
+ },
+ "selfie_multiclass_256x256.tflite": {
+  "bytes": 16371837,
+  "licence": "Apache-2.0",
+  "parts": [
+   "selfie_multiclass_256x256.tflite"
+  ]
+ },
+ "magic_touch.tflite": {
+  "bytes": 6227884,
+  "licence": "Apache-2.0",
+  "parts": [
+   "magic_touch.tflite"
+  ]
+ }
+}

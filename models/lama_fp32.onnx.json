@@ -1,0 +1,12 @@
+{
+ "file": "lama_fp32.onnx",
+ "sha256": "1faef5301d78db7dda502fe59966957ec4b79dd64e16f03ed96913c7a4eb68d6",
+ "bytes": 208044816,
+ "parts": [
+  "lama_fp32.onnx.part0",
+  "lama_fp32.onnx.part1",
+  "lama_fp32.onnx.part2",
+  "lama_fp32.onnx.part3",
+  "lama_fp32.onnx.part4"
+ ]
+}
