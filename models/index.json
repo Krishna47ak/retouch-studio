@@ -38,11 +38,11 @@
    "selfie_multiclass_256x256.tflite"
   ]
  },
- "magic_touch.tflite": {
-  "bytes": 6227884,
+ "interactive_segmentation.task": {
+  "bytes": 30525312,
   "licence": "Apache-2.0",
   "parts": [
-   "magic_touch.tflite"
+   "interactive_segmentation.task"
   ]
  }
 }
